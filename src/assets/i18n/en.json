@@ -292,6 +292,19 @@
               "ALT_TEXT": "Immagine della locandina dell'evento"
             }
           ]
+        },
+        {
+          "DATE": "2026-07-12T15:00:00Z",
+          "IMAGE": "./assets/img/events/openmovies.webp",
+          "TITLE": "",
+          "DESCRIPTION": "🎲 OPEN RPG: Cinema Day 🎲\n\n🎬 Want to step into one of your favorite movies? On this role-playing Sunday open to everyone, dive into the adventure!\n\n📅 Sunday, July 12th\n⏰ From 3:00 PM to 7:00 PM\n📝 Free registration at tinyurl.com/aleaopengdr\n🍿 The options are:\n\n🏴‍☠️ Pirates of the Caribbean – 7th Sea\nFull sails, drawn cutlasses, and a pinch of magic. Set sail for an adventure in 7th Sea, the swashbuckling role-playing game of privateers, cursed treasures, spectacular duels, and intrigue across the seven seas.\n\n🤠 They Call Me Trinity – Daggerheart\nSaloons, revolvers, and fistfights. Take part in creating a Spaghetti Western where the trains are fast, but the gunslingers and tricksters are even faster.\n\n⚔️ Conan the Barbarian – D&D 3.5\nSteel, blood, and sorcery. A plunge into the wildest heroic fantasy, played with a timeless classic: Dungeons & Dragons 3.5.\n\n👽 Alien – Chariot of the Gods\nIn space, no one can hear you scream. A mysterious signal, a drifting ship, and a crew with too many secrets: the official Alien system will take you into the heart of one of the most iconic sci-fi horror universes of all time.\n\n🎟️ And which ticket do you want?",
+          "EXPANSION": [
+            {
+              "TEXT": "",
+              "IMAGE": "./assets/img/events/openmovies.webp",
+              "ALT_TEXT": "Immagine della locandina dell'evento"
+            }
+          ]
         }
     ],
     "DESCRIPTION": [
