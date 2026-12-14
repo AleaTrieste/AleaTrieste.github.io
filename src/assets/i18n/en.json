@@ -321,13 +321,13 @@
         },
         {
           "DATE": "2026-10-31T20:00:00Z",
-          "IMAGE": "./assets/img/events/natalea_2026.jpeg",
+          "IMAGE": "./assets/img/events/natalea_2026.jpg",
           "TITLE": "",
           "DESCRIPTION": "",
           "EXPANSION": [
             {
-              "TEXT": "📆 Tuesday, december 29th, 2026\n🕖 8:00 PM\n📍 ALEA Headquarters, Via del Lavatoio 5, Trieste\n📝 Free evening open to everyone upon registration: https://tinyurl.com/AleaOpenDay\n 🎅🏻 This 2026 we're back to play some more board games after Christmas! 🎄 Invite your family and friends and may the most festive win! \n\n\nTo participate, please fill out the form \n Adults-only event",
-              "IMAGE": "./assets/img/events/natalea_2026.jpeg",
+              "TEXT": "📆 Tuesday, december 29th, 2026 - 8:00 PM\n📆 Sunday, january 3rd, 2027 - 3:00 PM\n\n📍 ALEA Headquarters, Via del Lavatoio 5, Trieste\n📝 Free open events to everyone upon registration: https://tinyurl.com/AleaOpenDay\n 🎅🏻 This 2026 we're back to play some more board games after Christmas! 🎄 Invite your family and friends and may the most festive win! \n\n\nTo participate, please fill out the form \n Adults-only event",
+              "IMAGE": "./assets/img/events/natalea_2026.jpg",
               "ALT_TEXT": "Immagine della locandina dell'evento"
             }
           ]
